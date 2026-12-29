@@ -183,3 +183,5 @@ STEP 3 — Generate Duplex Front/Back Paired PDF (via make_duplex_cards.py)
 - **`4` per side (`2 × 2`)** — Bigger, super comfortable pocket cards (**8 pages per sheet**).
 - **`9` per side (`3 × 3` Portrait)** — Exact A4 ratio (**18 pages per sheet**, 3 sheets for 48 pages).
 - **`12` per side (`6 × 2` Landscape / `3 × 4` Portrait)** — Ultra-compact (**24 pages per sheet**, just 2 sheets for 48 pages).
+#   M c a 1 - c o p y  
+ 
